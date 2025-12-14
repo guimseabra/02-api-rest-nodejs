@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "knex": "node --no-warnings --import tsx ./node_modules/knex/bin/cli.js",
@@ -15,21 +18,22 @@
   "license": "ISC",
   "dependencies": {
     "@fastify/cookie": "^11.0.2",
-    "@rocketseat/eslint-config": "^2.2.2",
     "dotenv": "^17.2.3",
-    "eslint": "^8.57.1",
     "fastify": "^5.6.2",
     "knex": "^2.4.2",
-    "sqlite3": "^5.1.7",
-    "tsx": "^4.21.0",
-    "typescript": "5.3",
+    "pg": "^8.16.3",
     "zod": "^4.1.13"
   },
   "devDependencies": {
+    "@rocketseat/eslint-config": "^2.2.2",
     "@types/node": "^24.10.2",
     "@types/supertest": "^6.0.3",
     "supertest": "^7.1.4",
     "tsup": "^8.5.1",
-    "vitest": "^4.0.15"
+    "vitest": "^4.0.15",
+    "eslint": "^8.57.1",
+    "sqlite3": "^5.1.7",
+    "tsx": "^4.21.0",
+    "typescript": "5.3"
   }
 }
